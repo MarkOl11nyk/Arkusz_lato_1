@@ -1,0 +1,56 @@
+*
+{
+    font-family: Garamond;
+    color:white;
+}
+
+header
+{
+    background-color:Indigo;
+    text-align: center;
+    padding: 2px;
+}
+
+.prawy,.lewy
+{
+    background-color:indigo;
+    height:600px;
+    width:20%;
+}
+
+.srodek
+{
+    background-color: black;
+    height:600px;
+    width:60%;
+    overflow: scroll;
+}
+
+
+section
+{
+    width:800px;
+}
+
+main 
+{
+    display:flex;
+    justify-content: space-between;
+}
+
+footer
+{
+    height:150px;
+    background-color: indigo;
+}
+
+li 
+{
+    padding: 5px;
+}
+
+input 
+{
+    margin: 10px;
+    color: indigo;
+}
